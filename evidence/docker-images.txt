@@ -1,0 +1,2 @@
+IMAGE              ID             DISK USAGE   CONTENT SIZE   EXTRA
+calculator:local   9395c5f48245        176MB         43.1MB        
