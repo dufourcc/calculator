@@ -1,21 +1,38 @@
-"""Complete this function for the SCCM4910 coursework.
 
-Place this file beside your existing lab calculator.py. The runner and
-file handling are supplied; write your own processing logic and tests.
-"""
+"""Complete this function for the SCCM4910 coursework."""
 
 from calculator import add, subtract, multiply, divide
 
 
 def process_calculation(operation, a_text, b_text):
-    """Return (status, result, error_code) for one calculation.
+    """Return (status, result, error_code) for one calculation."""
 
-    Inputs are strings. Trim whitespace and use the four imported lab functions.
-    Success: ("OK", numeric_result, "").
-    The error_code is empty on success because there is no error to report.
-    Error: ("ERROR", "", error_code).
+    operation = operation.strip()
 
-    Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
-    See the brief for the full contract. You may add small helper functions.
-    """
-    raise NotImplementedError("Complete process_calculation for the coursework")
+    operations = {
+        "add": add,
+        "subtract": subtract,
+        "multiply": multiply,
+        "divide": divide
+    }
+
+    # Check 1: Is the operation recognised?
+    if operation not in operations:
+        return ("ERROR", "", "UNKNOWN_OPERATION")
+
+    # Check 2: Can both inputs be converted into numbers?
+    try:
+        a = float(a_text.strip())
+        b = float(b_text.strip())
+    except ValueError:
+        return ("ERROR", "", "INVALID_NUMBER")
+
+    # Check 3: Are we attempting to divide by zero?
+    if operation == "divide" and b == 0:
+        return ("ERROR", "", "DIVISION_BY_ZERO")
+
+    # Check 4: Perform the calculation.
+    result = operations[operation](a, b)
+
+    # Check 5: Return the successful result.
+    return ("OK", result, "")
