@@ -1,0 +1,12 @@
+Run python -m pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.13.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/calculator/calculator
+collecting ... collected 0 items
+
+============================ no tests ran in 0.01s =============================
+Error: Process completed with exit code 5.
+
+
+https://github.com/dufourcc/calculator/actions/runs/50037643278/job/154251301909
