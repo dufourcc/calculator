@@ -6,3 +6,6 @@ __pycache__
 *.pyc
 evidence/
 out/
+results.csv
+mixed-results.csv
+smoke-output/

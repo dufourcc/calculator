@@ -22,3 +22,7 @@ jobs:
         run: python -m pip install -r requirements-dev.txt
       - name: Run the checks
         run: bash scripts/check.sh
+      - name: Build Docker image
+        run: docker build -t calculator:ci .
+      - name: Run container smoke check
+        run: bash scripts/smoke.sh
