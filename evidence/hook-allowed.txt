@@ -1,0 +1,14 @@
+Running calculator tests...
+============================= test session starts =============================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\const\AppData\Local\Python\pythoncore-3.15-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\const\calculator
+collecting ... collected 1 item
+
+test_batch_calculator.py::test_add PASSED                                [100%]
+
+============================== 1 passed in 0.19s ==============================
+All checks passed!
+[coursework 471651d] Implement process_calculation
+ 3 files changed, 39 insertions(+), 14 deletions(-)
+ create mode 100644 evidence/local-after.txt

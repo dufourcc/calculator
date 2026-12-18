@@ -1,0 +1,6 @@
+Record 4: DIVISION_BY_ZERO
+Processed 4 records: 3 succeeded, 1 failed.
+2c2
+< 1,OK,25.0,
+---
+> 1,OK,15.0,
